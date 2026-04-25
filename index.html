@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A66C2">
+  <title>RKB IMMO OS | Trouvez. Gérez. Investissez.</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="logo.png">
+  <style>
+    :root { --bleu-rkb: #0A66C2; --noir: #111; --gris: #f5f5f5; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: var(--gris); color: var(--noir); line-height: 1.6; }
+    header { background: var(--bleu-rkb); 
+
+color: white; padding: 1rem; text-align: center; position: sticky; top: 0; }
+    .logo { font-weight: 900; font-size: 1.5rem; }
+    .hero { padding: 3rem 1rem; text-align: center; background: white; }
+    .btn { background: var(--bleu-rkb); color: white; padding: 1rem 2rem; border: none; border-radius: 8px; font-weight: bold; text-decoration: none; display: inline-block; margin: 0.5rem; }
+    .btn-whatsapp { background: #25D366; }
+    .section { padding: 2rem 1rem; max-width: 600px; margin: 0 auto; }
+    .card { background: white; padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    footer { background: var(--noir); color: white; text-align: center; padding: 2rem 1rem; margin-top: 2rem; }
+
+  </style>
+</head>
+<body>
+  <header><div class="logo">RKB IMMO OS</div></header>
+  <section class="hero">
+    <h1>L'immobilier de Lubumbashi, simplifié.</h1>
+    <p>Trouvez, louez, gérez vos biens depuis votre téléphone. 0 frais d'agence cachés.</p>
+    <a href="https://wa.me/243814850504?text=Bonjour%20RKB%20IMMO%20OS%2C%20je%20cherche%20une%20maison" class="btn btn-whatsapp">WhatsApp : +243814850504</a>
+    <a href="#annonces" class="btn">Voir les annonces</a>
+  </section>
+  <section class="section" id="annonces">
+    <div class="card"><h3>1. Trouver en 
+
+24h</h3><p>Maisons vérifiées par RKB. Photos réelles. Prix transparents.</p></div>
+    <div class="card"><h3>2. RKB Garant</h3><p>Pas de garantie ? RKB avance pour vous. Vous payez en 3 fois.</p></div>
+    <div class="card"><h3>3. Gestion à distance</h3><p>Vous êtes à l'étranger ? On encaisse, on répare, on vous envoie l'argent.</p></div>
+  </section>
+  <footer><p><strong>RKB IMMO OS SARL U</strong></p><p>Lubumbashi | WhatsApp : +243814850504</p><p>0 USD pour lancer. 100% mobile.</p></footer>
+  <script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+
+{
+  "name": "RKB IMMO OS",
+  "short_name": "RKB IMMO",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0A66C2",
+  "theme_color": "#0A66C2",
+  "description": "Trouvez. Gérez. Investissez. Immobilier Lubumbashi 0 frais cachés.",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
